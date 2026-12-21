@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-archive-learning-simulation-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D archive learning simulation theme directory — SigmaOS component
 
 ## Component contract
 
